@@ -1,0 +1,17 @@
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.exe
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.deps.json
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.runtimeconfig.json
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.runtimeconfig.dev.json
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.dll
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.pdb
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfoInputs.cache
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfo.cs
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.sourcelink.json
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.dll
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\refint\DelegatesAndLINQ.dll
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.pdb
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.genruntimeconfig.cache
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\ref\DelegatesAndLINQ.dll
+F:\3rd Year BIT\Application Development\Workshops Practices\DelegatesAndLINQ\obj\Debug\net10.0\Delegate.A826BC5D.Up2Date
